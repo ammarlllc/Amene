@@ -56,5 +56,5 @@ app/src/main/
 ## Setup Instructions
 
 1. Build & install the app directly with Gradle (`gradle assembleDebug` / `gradle bundleDebug`).
-2. Prebuilt `.apk` and `.aab` artifacts are also placed in the `src/` directory.
+2. Prebuilt `.apk` and `.aab` artifacts are also placed in the `app/src/` directory.
 3. To use **Judge0 CE / RapidAPI** or a self-hosted **Piston** server instead of the default **Wandbox Public API**, tap the **Settings** gear icon in the top bar of the Library or Editor screen and enter your endpoint URL and optional API key.
