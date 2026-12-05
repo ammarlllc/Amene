@@ -1,0 +1,175 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R] /Count 4 >>
+endobj
+5 0 obj
+<< /Length 1969 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Python 3 Fundamentals) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Python  |  Variables, Control Flow & Data Structures) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 1 / 4) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (1. Variables, Types & Formatted Output) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Python uses dynamic typing, meaning variables bind to objects at runtime) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (without explicit type declarations. Clean naming uses snake_case.) Tj ET
+BT /F2 13 Tf 0.08 0.35 0.62 rg 44 628 Td (Core Built-in Types) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 56 608 Td (* int & float: Arbitrary-precision integers and IEEE 754 floats.) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 56 590 Td (* str: Immutable Unicode text supporting f-string interpolation.) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 56 572 Td (* bool: True and False values used in conditional branching.) Tj ET
+0.94 0.96 0.98 rg 44 490 524 74 re f
+0.22 0.74 0.97 rg 44 490 3.5 74 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 546 Td (language = "Python") Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 532 Td (version = 3.12) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 518 Td (is_awesome = True) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 504 Td (print\(f"Learning {language} {version} -> {is_awesome}"\)) Tj ET
+0.92 0.98 0.95 rg 44 434 524 46 re f
+0.10 0.65 0.45 rg 44 434 3.5 46 re f
+BT /F2 9.5 Tf 0.06 0.35 0.24 rg 56 462 Td (PRO TIP: Use f-strings \(f"{var:.2f}"\) for fast, readable formatting) Tj ET
+BT /F2 9.5 Tf 0.06 0.35 0.24 rg 56 447 Td (instead of string concatenation.) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (1 / 4) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1927 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Python 3 Fundamentals) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Python  |  Variables, Control Flow & Data Structures) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 2 / 4) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (2. Control Flow & Loops) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Indentation defines code blocks in Python. Standard style uses 4 spaces per) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (indentation level.) Tj ET
+0.94 0.96 0.98 rg 44 514 524 130 re f
+0.22 0.74 0.97 rg 44 514 3.5 130 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (score = 88) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (if score >= 90:) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td (    grade = "A") Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (elif score >= 80:) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 570 Td (    grade = "B") Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 556 Td (else:) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 542 Td (    grade = "C") Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 528 Td (print\("Grade:", grade\)) Tj ET
+BT /F2 13 Tf 0.08 0.35 0.62 rg 44 488 Td (For & While Loops) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 468 Td (Iterate cleanly over sequences using for-in loops and range\(start, stop,) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 452 Td (step\).) Tj ET
+0.94 0.96 0.98 rg 44 394 524 46 re f
+0.22 0.74 0.97 rg 44 394 3.5 46 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 422 Td (for i in range\(1, 6\):) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 408 Td (    print\(f"Step {i}: square = {i * i}"\)) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (2 / 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1636 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Python 3 Fundamentals) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Python  |  Variables, Control Flow & Data Structures) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 3 / 4) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (3. Lists, Dictionaries & Comprehensions) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Lists store ordered mutable collections, while dictionaries store fast O\(1\)) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (key-value mappings.) Tj ET
+0.94 0.96 0.98 rg 44 542 524 102 re f
+0.22 0.74 0.97 rg 44 542 3.5 102 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (nums = [1, 2, 3, 4, 5, 6]) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (evens = [n * 10 for n in nums if n % 2 == 0]) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td (scores = {"alice": 95, "bob": 87}) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (for name, val in scores.items\(\):) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 570 Td (    print\(f"{name.title\(\)}: {val}"\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 556 Td (print\("Evens x10:", evens\)) Tj ET
+0.92 0.98 0.95 rg 44 501 524 31 re f
+0.10 0.65 0.45 rg 44 501 3.5 31 re f
+BT /F2 9.5 Tf 0.06 0.35 0.24 rg 56 514 Td (TRY IT: Tap 'Try Code' to modify the list comprehension and run it live.) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (3 / 4) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 1697 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Python 3 Fundamentals) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Python  |  Variables, Control Flow & Data Structures) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 4 / 4) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (4. Functions & Practice Exercise) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Define reusable functions with def, default arguments, and type hints for) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (clarity.) Tj ET
+0.94 0.96 0.98 rg 44 528 524 116 re f
+0.22 0.74 0.97 rg 44 528 3.5 116 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (def fibonacci\(n: int\) -> list[int]:) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (    seq = [0, 1]) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td (    while len\(seq\) < n:) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (        seq.append\(seq[-1] + seq[-2]\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 570 Td (    return seq[:n]) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 556 Td () Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 542 Td (print\("First 8 Fibonacci:", fibonacci\(8\)\)) Tj ET
+BT /F2 13 Tf 0.08 0.35 0.62 rg 44 502 Td (Practice Challenge) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 56 482 Td (* Write a function word_freq\(text\) that counts word occurrences using a) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 56 467 Td (  dict.) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (4 / 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000222 00000 n 
+0000000299 00000 n 
+0000002320 00000 n 
+0000002466 00000 n 
+0000004445 00000 n 
+0000004591 00000 n 
+0000006279 00000 n 
+0000006426 00000 n 
+0000008176 00000 n 
+0000008324 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+8374
+%%EOF

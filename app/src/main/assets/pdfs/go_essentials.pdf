@@ -1,0 +1,160 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R] /Count 4 >>
+endobj
+5 0 obj
+<< /Length 1758 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Go \(Golang\) Essentials) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Go  |  Types, Structs, Goroutines & Channels) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 1 / 4) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (1. Packages, Variables & Short Declarations) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Go compiles directly to fast native machine code with static typing, garbage) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (collection, and built-in concurrency primitives.) Tj ET
+0.94 0.96 0.98 rg 44 514 524 130 re f
+0.22 0.74 0.97 rg 44 514 3.5 130 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (package main) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (import "fmt") Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td () Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (func main\(\) {) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 570 Td (    name := "Gopher") Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 556 Td (    year := 2026) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 542 Td (    fmt.Printf\("Hello %s in %d!\\n", name, year\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 528 Td (}) Tj ET
+0.92 0.98 0.95 rg 44 458 524 46 re f
+0.10 0.65 0.45 rg 44 458 3.5 46 re f
+BT /F2 9.5 Tf 0.06 0.35 0.24 rg 56 486 Td (NOTE: Go enforces unused variable and import checks at compile time to) Tj ET
+BT /F2 9.5 Tf 0.06 0.35 0.24 rg 56 471 Td (keep codebases clean.) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (1 / 4) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1406 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Go \(Golang\) Essentials) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Go  |  Types, Structs, Goroutines & Channels) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 2 / 4) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (2. Slices, Maps & Range Loops) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Slices are dynamic views over arrays. Use append\(\) to grow slices and range to) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (iterate cleanly.) Tj ET
+0.94 0.96 0.98 rg 44 542 524 102 re f
+0.22 0.74 0.97 rg 44 542 3.5 102 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (langs := []string{"Go", "Python", "Rust"}) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (for idx, lang := range langs {) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td (    fmt.Printf\("[%d] %s\\n", idx, lang\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (}) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 570 Td (counts := map[string]int{"go": 10, "py": 8}) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 556 Td (fmt.Println\("Map:", counts\)) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (2 / 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1439 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Go \(Golang\) Essentials) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Go  |  Types, Structs, Goroutines & Channels) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 3 / 4) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (3. Structs & Methods) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Go favors composition with structs and interfaces rather than class) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (inheritance.) Tj ET
+0.94 0.96 0.98 rg 44 514 524 130 re f
+0.22 0.74 0.97 rg 44 514 3.5 130 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (type User struct {) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (    Name  string) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td (    Level int) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (}) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 570 Td () Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 556 Td (func \(u User\) Summary\(\) string {) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 542 Td (    return fmt.Sprintf\("%s \(Lv.%d\)", u.Name, u.Level\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 528 Td (}) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (3 / 4) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 1324 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Go \(Golang\) Essentials) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Go  |  Types, Structs, Goroutines & Channels) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 4 / 4) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (4. Goroutines & Channels) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Prefix any function call with 'go' to launch a lightweight goroutine.) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (Coordinate work safely using typed channels.) Tj ET
+0.94 0.96 0.98 rg 44 556 524 88 re f
+0.22 0.74 0.97 rg 44 556 3.5 88 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (ch := make\(chan string, 2\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (go func\(\) { ch <- "task 1 done" }\(\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td (go func\(\) { ch <- "task 2 done" }\(\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (fmt.Println\(<-ch\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 570 Td (fmt.Println\(<-ch\)) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (4 / 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000222 00000 n 
+0000000299 00000 n 
+0000002109 00000 n 
+0000002255 00000 n 
+0000003713 00000 n 
+0000003859 00000 n 
+0000005350 00000 n 
+0000005497 00000 n 
+0000006874 00000 n 
+0000007022 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+7072
+%%EOF

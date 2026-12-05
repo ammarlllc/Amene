@@ -1,0 +1,6 @@
+{
+  "name": "CodeRead IDE",
+  "description": "All-in-one programming PDF reader and multi-language code compiler with offline HTML/CSS/JS preview and Room snippet storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

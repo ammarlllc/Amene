@@ -1,0 +1,124 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+5 0 obj
+<< /Length 1719 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Go CLI & Error Patterns) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Go  |  Stdin, Defer & Robust Error Handling) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 1 / 3) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (1. Explicit Error Values) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Instead of exceptions, Go functions return an error value as the last return) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (parameter. Always check err != nil.) Tj ET
+0.94 0.96 0.98 rg 44 458 524 186 re f
+0.22 0.74 0.97 rg 44 458 3.5 186 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (package main) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (import \() Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td (    "errors") Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (    "fmt") Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 570 Td (\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 556 Td () Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 542 Td (func divide\(a, b float64\) \(float64, error\) {) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 528 Td (    if b == 0 {) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 514 Td (        return 0, errors.New\("division by zero"\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 500 Td (    }) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 486 Td (    return a / b, nil) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 472 Td (}) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (1 / 3) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1264 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Go CLI & Error Patterns) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Go  |  Stdin, Defer & Robust Error Handling) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 2 / 3) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (2. Defer & Resource Cleanup) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (The defer keyword schedules a function call to execute right before the) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (surrounding function returns, ensuring files and locks are always closed.) Tj ET
+0.94 0.96 0.98 rg 44 570 524 74 re f
+0.22 0.74 0.97 rg 44 570 3.5 74 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (func process\(\) {) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (    defer fmt.Println\("Cleanup finished"\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td (    fmt.Println\("Running main task..."\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (}) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (2 / 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1221 >>
+stream
+1 1 1 rg 0 0 612 792 re f
+0.06 0.09 0.16 rg 0 740 612 52 re f
+0.22 0.74 0.97 rg 0 737 612 3 re f
+BT /F2 11 Tf 1 1 1 rg 44 762 Td (Go CLI & Error Patterns) Tj ET
+BT /F1 9 Tf 0.65 0.75 0.88 rg 44 748 Td (Go  |  Stdin, Defer & Robust Error Handling) Tj ET
+BT /F2 9 Tf 0.22 0.74 0.97 rg 510 760 Td (Page 3 / 3) Tj ET
+BT /F2 18 Tf 0.06 0.09 0.16 rg 44 706 Td (3. Reading Stdin with bufio.Scanner) Tj ET
+0.85 0.89 0.94 rg 44 696 524 1.5 re f
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 672 Td (Use bufio.NewScanner\(os.Stdin\) to process line-by-line input efficiently in) Tj ET
+BT /F1 10.5 Tf 0.15 0.18 0.24 rg 44 656 Td (CLI utilities.) Tj ET
+0.94 0.96 0.98 rg 44 570 524 74 re f
+0.22 0.74 0.97 rg 44 570 3.5 74 re f
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 626 Td (scanner := bufio.NewScanner\(os.Stdin\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 612 Td (if scanner.Scan\(\) {) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 598 Td (    fmt.Println\("Echo:", scanner.Text\(\)\)) Tj ET
+BT /F3 9.5 Tf 0.08 0.12 0.20 rg 56 584 Td (}) Tj ET
+0.85 0.89 0.94 rg 44 46 524 1 re f
+BT /F1 8.5 Tf 0.45 0.50 0.58 rg 44 30 Td (CodeRead IDE Offline Study Guide  -  Tap 'Try Code' to run examples) Tj ET
+BT /F2 8.5 Tf 0.45 0.50 0.58 rg 525 30 Td (3 / 3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000222 00000 n 
+0000000292 00000 n 
+0000002063 00000 n 
+0000002209 00000 n 
+0000003525 00000 n 
+0000003671 00000 n 
+0000004944 00000 n 
+0000005091 00000 n 
+trailer
+<< /Size 12 /Root 11 0 R >>
+startxref
+5141
+%%EOF
